@@ -1,0 +1,7 @@
+{
+  "name": "ReSource — B2B Resource Matching Platform",
+  "description": "Platform inovasi pencocokan material sisa B2B dan sirkular ekonomi untuk mewujudkan SDG 12 (Responsible Consumption & Production).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
